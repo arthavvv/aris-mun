@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-gold-deep: var(--gold-deep);
+
+  --font-sans: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), 'Cormorant Garamond', serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  color-scheme: dark;
+  --background: #070706;
+  --foreground: #eee7d8;
+  --card: #0c0a08;
+  --card-foreground: #eee7d8;
+  --muted: #16120b;
+  --muted-foreground: #9d988e;
+  --border: rgba(140, 104, 39, 0.15);
+  --input: #060605;
+  --ring: #b4862d;
+
+  --gold: #d2a342;
+  --gold-bright: #e4ba55;
+  --gold-deep: #a47620;
+
+  --radius: 0px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  ::selection {
+    background: var(--gold);
+    color: #080706;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: var(--gold);
+  }
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold-deep));
+  }
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2.4px;
+    font-weight: 700;
+    color: var(--gold);
+    text-transform: uppercase;
+  }
+}

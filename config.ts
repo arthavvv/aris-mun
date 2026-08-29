@@ -1,1 +1,0 @@
-export const cfg={name:process.env.MUN_NAME||"ARIS MUN",year:process.env.MUN_YEAR||"2026",fee:Number(process.env.REGISTRATION_FEE_PAISE||49900),app:process.env.NEXT_PUBLIC_APP_URL||"http://localhost:3000"};

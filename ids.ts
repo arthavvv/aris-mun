@@ -1,1 +1,0 @@
-import crypto from "crypto";export const delegateId=()=>`ARIS-${process.env.MUN_YEAR||"2026"}-${crypto.randomBytes(4).toString("hex").toUpperCase()}`;export const qrToken=()=>crypto.randomBytes(32).toString("hex");
